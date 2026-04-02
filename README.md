@@ -1,16 +1,40 @@
-# to_do
+# To-Do
 
-A new Flutter project.
+A simple Flutter to-do app that helps users create and manage daily tasks.
+
+## Features
+
+- Add new tasks easily
+- View a list of created tasks
+- Organize daily tasks in a simple interface
+- Clean and minimal design
+- Built with Flutter and Dart
+
+## Screens Used in the Project
+
+- `main.dart` → app entry point
+- `to_dos.dart` → main to-do screen and app structure
+- `new_to_dos.dart` → form for adding a new task
+- `to_dos_list` → displays the list of tasks
+- `to_do.dart` → main to-do model
+- `to_do_task.dart` → task-related data model
+
+## How It Works
+
+The app starts with the main to-do screen.  
+When the user adds a new task, the entered data is processed and displayed in the task list on the screen.
+
+## Technologies
+
+- Flutter
+- Dart
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+To run this project locally:
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+git clone https://github.com/iremcimen/To-Do.git
+cd To-Do
+flutter pub get
+flutter run
